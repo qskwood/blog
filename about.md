@@ -1,7 +1,7 @@
 ---
 layout: page
 title: About Me
-description: About Quinn Wood: who he is, what he's into, and where you can find him.
+description: "About Quinn Wood: who he is, what he's into, and where you can find him."
 permalink: /about/
 ---
 
