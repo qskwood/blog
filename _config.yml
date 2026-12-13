@@ -5,4 +5,5 @@ url: "https://qskwood.me"
 titles_from_headings:
   enabled: false
 plugins:
+  - jekyll-seo-tag
   - jekyll-sitemap
