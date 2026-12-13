@@ -1,5 +1,6 @@
 ---
 layout: home
+description: Quinn Wood's blog about projects he's working on and things he's learned.
 ---
 
 # Fixing things until they’re broken since 2008
