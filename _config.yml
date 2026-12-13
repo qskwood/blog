@@ -7,3 +7,4 @@ titles_from_headings:
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+strict_front_matter: true
