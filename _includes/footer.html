@@ -1,0 +1,13 @@
+<script>
+  (function() {
+    const baseurl = "{{ site.baseurl }}";
+    if (!baseurl) return;
+
+    document.querySelectorAll(".post-content img").forEach(img => {
+      const src = img.getAttribute("src");
+      if (src && src.startsWith("/") && !src.startsWith("//") && !src.startsWith(baseurl + "/")) {
+        img.setAttribute("src", baseurl + src);
+      }
+    });
+  })();
+</script>
